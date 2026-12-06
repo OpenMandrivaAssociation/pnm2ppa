@@ -32,10 +32,10 @@ USB-based printers.
 
 %prep
 %setup -q -a1
-%patch0 -p1
-%patch1 -p1
-%patch2 -p0
-%patch3 -p1
+%patch 0 -p1
+%patch 1 -p1
+%patch 2 -p0
+%patch 3 -p1
 
 # fix attribs
 find -type f | xargs chmod 644
